@@ -1,6 +1,7 @@
 ## Document
 * [Github Action Settings](https://github.com/Seogun95/Bipum-In-FE/wiki/%5BDocument%5D-FE-Github-Action-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)
 * [Infinite Scroll 사용 방법](https://github.com/Seogun95/Bipum-In-FE/wiki/%5BDocument%5D-Infinite-scroll-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)
+* [suspense & lazy import 사용 방법](https://github.com/Seogun95/Bipum-In-FE/wiki/%5BDocument%5D-suspense-&-lazy-import-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)
 
 
 ## Concern
