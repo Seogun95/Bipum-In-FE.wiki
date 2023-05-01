@@ -39,7 +39,7 @@ export default class SSE {
 
 2. SSE 클래스를 import
 ```jsx
-SSE 클래스를 import
+import SSE from './SSE.js';
 ```
 
 3. SSE 클래스의 인스턴스를 생성
